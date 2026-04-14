@@ -6,9 +6,9 @@ const app = express();
 
 app.use(express.json());
 
-// Rota para servir o seu HTML (se você tiver um arquivo HTML principal)
+// Rota para servir o seu HTML 
 app.get('/', (req, res) => {
-  res.sendFile(path.join(__dirname, 'public', 'index.html')); // Ou onde quer que seu HTML esteja
+  res.sendFile(path.join(__dirname, 'public', 'index.html')); 
 });
 
 app.use(express.static(path.join(__dirname, 'public')));
